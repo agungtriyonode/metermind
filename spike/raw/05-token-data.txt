@@ -1,0 +1,31 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 200 OK
+Date: Sat, 05 Dec 2026 01:00:55 GMT
+Content-Type: application/json; charset=utf-8
+CF-RAY: a64f1de02c54c881-SEA
+Server: cloudflare
+x-frame-options: SAMEORIGIN
+x-xss-protection: 0
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+referrer-policy: strict-origin-when-cross-origin
+Cache-Control: max-age=30, public, must-revalidate, s-maxage=10
+access-control-allow-origin: *
+access-control-allow-methods: POST, PUT, DELETE, GET, OPTIONS
+access-control-request-method: *
+access-control-allow-headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+access-control-expose-headers: link, per-page, total
+payment-response: eyJzdWNjZXNzIjp0cnVlLCJ0cmFuc2FjdGlvbiI6ImQySkVNRjhUakVDZnYzR2NKVU1zM3h4dnpheTNhQzhHTDFiNkxnZFlKVzNZYzFqS0xGNkN5UEN6czRXS0dXYlkyY2hvUUNWWmFvdUtXZVBvQ1l3WjRoNyIsIm5ldHdvcmsiOiJzb2xhbmE6NWV5a3Q0VXNGdjhQOE5KZFRSRXBZMXZ6cUtxWkt2ZHAiLCJwYXllciI6IkhycG1MN0VZdGFXN1VBRzZpeDFXYnBuYVRacG1qMkJWdFZ5QlJBaEo3a1lnIiwiZXJyb3JSZWFzb24iOm51bGx9
+vary: Accept-Encoding, Origin
+etag: W/"954223c4c72ff628bd078fb7b74f176a"
+x-request-id: c0350f9a-f76b-40ce-903c-ef855f007b28
+x-runtime: 0.966048
+content-security-policy: default-src 'none'; frame-ancestors 'none'
+cross-origin-resource-policy: cross-origin
+cross-origin-opener-policy: same-origin
+permissions-policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()
+cf-cache-status: STALE
+Transfer-Encoding: chunked
+
+{"data":{"id":"solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263","type":"token","attributes":{"address":"DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263","name":"Bonk","symbol":"Bonk","decimals":5,"image_url":"https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587","coingecko_coin_id":"bonk","total_supply":"8799426337430243725.0","normalized_total_supply":"87994263374302.4","price_usd":"0.000001989240913","fdv_usd":"175041788.853483","total_reserve_in_usd":"1317934.00002634548375460296903587468185675620864833264064222158768546667951603591566088398640539766736102256677688529329245849396059648534626828","volume_usd":{"h24":"616799.660540413"},"market_cap_usd":"175041788.853483"},"relationships":{"top_pools":{"data":[{"id":"solana_31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777","type":"pool"},{"id":"solana_5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9","type":"pool"},{"id":"solana_5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J","type":"pool"}]}}}}

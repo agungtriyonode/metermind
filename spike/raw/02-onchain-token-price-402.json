@@ -1,0 +1,245 @@
+{
+  "x402Version": 2,
+  "resource": {
+    "url": "https://pro-api.coingecko.com/api/v3/x402/onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112",
+    "description": "Query onchain DEX token price & market data based on the provided token contract addresses on a network.",
+    "mimeType": "application/json"
+  },
+  "accepts": [
+    {
+      "scheme": "exact",
+      "network": "eip155:8453",
+      "amount": "5000",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x110cdBba7FE6434Ec4CE3464CC523942ad6Fb784",
+      "maxTimeoutSeconds": 60,
+      "extra": {
+        "name": "USD Coin",
+        "version": "2"
+      }
+    },
+    {
+      "scheme": "exact",
+      "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+      "amount": "5000",
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "payTo": "8XhngTRitTcUJMiaDJ6azw8GRSiFPpwhnmV3HYQLHUpL",
+      "maxTimeoutSeconds": 60,
+      "extra": {
+        "feePayer": "D6ZhtNQ5nT9ZnTHUbqXZsTx5MH2rPFiBBggX4hY1WePM"
+      }
+    },
+    {
+      "scheme": "exact",
+      "network": "eip155:137",
+      "amount": "5000",
+      "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+      "payTo": "0x110cdBba7FE6434Ec4CE3464CC523942ad6Fb784",
+      "maxTimeoutSeconds": 60,
+      "extra": {
+        "name": "USD Coin",
+        "version": "2"
+      }
+    }
+  ],
+  "extensions": {
+    "bazaar": {
+      "info": {
+        "input": {
+          "type": "http",
+          "method": "GET",
+          "queryParams": {
+            "include_market_cap": true,
+            "mcap_fdv_fallback": true,
+            "include_24hr_vol": true,
+            "include_24hr_price_change": true,
+            "include_total_reserve_in_usd": true,
+            "include_inactive_source": true
+          },
+          "pathParams": {
+            "network": "eth",
+            "addresses": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+          }
+        },
+        "output": {
+          "type": "json",
+          "example": {
+            "data": {
+              "id": "1ba898f0-eda2-4291-9491-9a5b323f66ef",
+              "type": "simple_token_price",
+              "attributes": {
+                "token_prices": {
+                  "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "2289.33"
+                },
+                "market_cap_usd": {
+                  "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "6692452895.779648"
+                },
+                "h24_volume_usd": {
+                  "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "965988358.733808"
+                },
+                "h24_price_change_percentage": {
+                  "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "3.3870290336"
+                },
+                "total_reserve_in_usd": {
+                  "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "1576179559.94669772339136684208"
+                },
+                "last_trade_timestamp": {
+                  "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 1711356300
+                }
+              }
+            }
+          }
+        }
+      },
+      "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "const": "http"
+              },
+              "method": {
+                "type": "string",
+                "enum": [
+                  "GET"
+                ]
+              },
+              "queryParams": {
+                "type": "object",
+                "properties": {
+                  "include_market_cap": {
+                    "type": "boolean"
+                  },
+                  "mcap_fdv_fallback": {
+                    "type": "boolean"
+                  },
+                  "include_24hr_vol": {
+                    "type": "boolean"
+                  },
+                  "include_24hr_price_change": {
+                    "type": "boolean"
+                  },
+                  "include_total_reserve_in_usd": {
+                    "type": "boolean"
+                  },
+                  "include_inactive_source": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "pathParams": {
+                "type": "object",
+                "properties": {
+                  "network": {
+                    "type": "string"
+                  },
+                  "addresses": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "network",
+                  "addresses"
+                ]
+              }
+            },
+            "required": [
+              "type",
+              "method"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string"
+              },
+              "example": {
+                "type": "object",
+                "properties": {
+                  "data": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "type": {
+                        "type": "string"
+                      },
+                      "attributes": {
+                        "type": "object",
+                        "properties": {
+                          "token_prices": {
+                            "type": "object",
+                            "additionalProperties": {
+                              "type": "string"
+                            }
+                          },
+                          "market_cap_usd": {
+                            "type": "object",
+                            "additionalProperties": {
+                              "type": "string"
+                            }
+                          },
+                          "h24_volume_usd": {
+                            "type": "object",
+                            "additionalProperties": {
+                              "type": "string"
+                            }
+                          },
+                          "h24_price_change_percentage": {
+                            "type": "object",
+                            "additionalProperties": {
+                              "type": "string"
+                            }
+                          },
+                          "total_reserve_in_usd": {
+                            "type": "object",
+                            "additionalProperties": {
+                              "type": "string"
+                            }
+                          },
+                          "last_trade_timestamp": {
+                            "type": "object",
+                            "additionalProperties": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "required": [
+                          "token_prices"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "type",
+                      "attributes"
+                    ]
+                  }
+                },
+                "required": [
+                  "data"
+                ]
+              }
+            },
+            "required": [
+              "type",
+              "example"
+            ]
+          }
+        },
+        "required": [
+          "input",
+          "output"
+        ]
+      },
+      "routeTemplate": "/api/v3/x402/onchain/simple/networks/:network/token_price/:addresses"
+    }
+  }
+}

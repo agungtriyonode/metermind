@@ -1,0 +1,426 @@
+{
+  "x402Version": 2,
+  "resource": {
+    "url": "https://pro-api.coingecko.com/api/v3/x402/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "description": "Query the latest onchain DEX price, liquidity, and market data of a token, based on the provided token contract address on a network",
+    "mimeType": "application/json"
+  },
+  "accepts": [
+    {
+      "scheme": "exact",
+      "network": "eip155:8453",
+      "amount": "5000",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x110cdBba7FE6434Ec4CE3464CC523942ad6Fb784",
+      "maxTimeoutSeconds": 60,
+      "extra": {
+        "name": "USD Coin",
+        "version": "2"
+      }
+    },
+    {
+      "scheme": "exact",
+      "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+      "amount": "5000",
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "payTo": "8XhngTRitTcUJMiaDJ6azw8GRSiFPpwhnmV3HYQLHUpL",
+      "maxTimeoutSeconds": 60,
+      "extra": {
+        "feePayer": "D6ZhtNQ5nT9ZnTHUbqXZsTx5MH2rPFiBBggX4hY1WePM"
+      }
+    },
+    {
+      "scheme": "exact",
+      "network": "eip155:137",
+      "amount": "5000",
+      "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+      "payTo": "0x110cdBba7FE6434Ec4CE3464CC523942ad6Fb784",
+      "maxTimeoutSeconds": 60,
+      "extra": {
+        "name": "USD Coin",
+        "version": "2"
+      }
+    }
+  ],
+  "extensions": {
+    "bazaar": {
+      "info": {
+        "input": {
+          "type": "http",
+          "method": "GET",
+          "queryParams": {
+            "include": "top_pools",
+            "include_composition": true,
+            "include_inactive_source": true
+          },
+          "pathParams": {
+            "network": "eth",
+            "address": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+          }
+        },
+        "output": {
+          "type": "json",
+          "example": {
+            "data": {
+              "id": "eth_0xdac17f958d2ee523a2206206994597c13d831ec7",
+              "type": "token",
+              "attributes": {
+                "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+                "name": "Tether USD",
+                "symbol": "USDT",
+                "decimals": 6,
+                "image_url": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
+                "coingecko_coin_id": "tether",
+                "total_supply": "91775654692250534.0",
+                "normalized_total_supply": "91775654692.2505",
+                "price_usd": "0.999188255",
+                "fdv_usd": "91700939859.6687",
+                "total_reserve_in_usd": "405089394.14192413773442554227",
+                "volume_usd": {
+                  "h24": "1142454033.37436"
+                },
+                "market_cap_usd": "171798403974.784",
+                "last_trade_timestamp": 1712534400
+              },
+              "relationships": {
+                "top_pools": {
+                  "data": [
+                    {
+                      "id": "eth_0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
+                      "type": "pool"
+                    },
+                    {
+                      "id": "eth_0xf063bd202e45d6b2843102cb4ece339026645d4a",
+                      "type": "pool"
+                    },
+                    {
+                      "id": "eth_0x8aa4e11cbdf30eedc92100f4c8a31ff748e201d44712cc8c90d189edaa8e4e47",
+                      "type": "pool"
+                    }
+                  ]
+                }
+              }
+            },
+            "included": [
+              {
+                "id": "eth_0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
+                "type": "pool",
+                "attributes": {
+                  "base_token_price_usd": "0.999949947925521",
+                  "base_token_price_native_currency": "0.000223341206041575",
+                  "base_token_balance": "74198606.301554",
+                  "base_token_liquidity_usd": "74194892.50738515",
+                  "quote_token_price_usd": "0.99918825500163",
+                  "quote_token_price_native_currency": "0.000223171080110164",
+                  "quote_token_balance": "29771050.29628",
+                  "quote_token_liquidity_usd": "29746883.795105774",
+                  "base_token_price_quote_token": "1.0007623117",
+                  "quote_token_price_base_token": "0.9992382689",
+                  "address": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
+                  "name": "USDC / USDT",
+                  "pool_created_at": "2025-09-18T08:28:30Z",
+                  "token_price_usd": "0.99918825500163",
+                  "fdv_usd": "91700939859.6687",
+                  "market_cap_usd": "171798403975.064",
+                  "price_change_percentage": {
+                    "m5": "-0.02",
+                    "m15": "-0.65",
+                    "m30": "-0.01",
+                    "h1": "0",
+                    "h6": "-0.18",
+                    "h24": "-0.5"
+                  },
+                  "transactions": {
+                    "m5": {
+                      "buys": 0,
+                      "sells": 2,
+                      "buyers": 0,
+                      "sellers": 2
+                    },
+                    "m15": {
+                      "buys": 4,
+                      "sells": 7,
+                      "buyers": 3,
+                      "sellers": 5
+                    },
+                    "m30": {
+                      "buys": 12,
+                      "sells": 19,
+                      "buyers": 7,
+                      "sellers": 9
+                    },
+                    "h1": {
+                      "buys": 39,
+                      "sells": 48,
+                      "buyers": 16,
+                      "sellers": 15
+                    },
+                    "h6": {
+                      "buys": 180,
+                      "sells": 271,
+                      "buyers": 31,
+                      "sellers": 35
+                    },
+                    "h24": {
+                      "buys": 870,
+                      "sells": 1109,
+                      "buyers": 55,
+                      "sellers": 59
+                    }
+                  },
+                  "volume_usd": {
+                    "m5": "988.7572917698",
+                    "m15": "1857835.95996426",
+                    "m30": "3190909.49729904",
+                    "h1": "9434171.29930675",
+                    "h6": "84784863.3965608",
+                    "h24": "388004708.962186"
+                  },
+                  "reserve_in_usd": "103939687.035"
+                },
+                "relationships": {
+                  "base_token": {
+                    "data": {
+                      "id": "eth_0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+                      "type": "token"
+                    }
+                  },
+                  "quote_token": {
+                    "data": {
+                      "id": "eth_0xdac17f958d2ee523a2206206994597c13d831ec7",
+                      "type": "token"
+                    }
+                  },
+                  "dex": {
+                    "data": {
+                      "id": "fluid-ethereum",
+                      "type": "dex"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "const": "http"
+              },
+              "method": {
+                "type": "string",
+                "enum": [
+                  "GET"
+                ]
+              },
+              "queryParams": {
+                "type": "object",
+                "properties": {
+                  "include": {
+                    "type": "string",
+                    "enum": [
+                      "top_pools"
+                    ]
+                  },
+                  "include_composition": {
+                    "type": "boolean"
+                  },
+                  "include_inactive_source": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "pathParams": {
+                "type": "object",
+                "properties": {
+                  "network": {
+                    "type": "string"
+                  },
+                  "address": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "network",
+                  "address"
+                ]
+              }
+            },
+            "required": [
+              "type",
+              "method"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string"
+              },
+              "example": {
+                "type": "object",
+                "properties": {
+                  "data": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "type": {
+                        "type": "string"
+                      },
+                      "attributes": {
+                        "type": "object",
+                        "properties": {
+                          "address": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "symbol": {
+                            "type": "string"
+                          },
+                          "decimals": {
+                            "type": "integer"
+                          },
+                          "image_url": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "coingecko_coin_id": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "total_supply": {
+                            "type": "string"
+                          },
+                          "normalized_total_supply": {
+                            "type": "string"
+                          },
+                          "price_usd": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "fdv_usd": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "total_reserve_in_usd": {
+                            "type": "string"
+                          },
+                          "volume_usd": {
+                            "type": "object",
+                            "additionalProperties": {
+                              "type": "string"
+                            }
+                          },
+                          "market_cap_usd": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "last_trade_timestamp": {
+                            "type": [
+                              "integer",
+                              "null"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "address",
+                          "name",
+                          "symbol"
+                        ]
+                      },
+                      "relationships": {
+                        "type": "object",
+                        "properties": {
+                          "top_pools": {
+                            "type": "object",
+                            "properties": {
+                              "data": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "type": {
+                                      "type": "string"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "type",
+                      "attributes"
+                    ]
+                  },
+                  "included": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "type": {
+                          "type": "string"
+                        },
+                        "attributes": {
+                          "type": "object"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "type",
+                        "attributes"
+                      ]
+                    }
+                  }
+                },
+                "required": [
+                  "data"
+                ]
+              }
+            },
+            "required": [
+              "type",
+              "example"
+            ]
+          }
+        },
+        "required": [
+          "input",
+          "output"
+        ]
+      },
+      "routeTemplate": "/api/v3/x402/onchain/networks/:network/tokens/:address"
+    }
+  }
+}
